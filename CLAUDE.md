@@ -19,6 +19,8 @@
 - Credenciais, IDs, webhooks, domínios, APIs e URLs de mídia são próprios de cada cliente. Nunca comitar segredos.
 - Os originais fornecidos são **referências candidatas**, não bases homologadas em produção. Não afirmar que passaram testes sem evidências.
 
+- Para novos agentes e evoluções, adotar o padrão de auditoria de conversas com PostgreSQL + pgvector descrito em `modules/auditoria-pgvector/README.md`: busca híbrida, recuperação de contexto, evidências correlacionadas a prompts/workflows/logs e análise por auditor separado. Isolamento por tenant, revisão humana e homologação são obrigatórios; não ativar nem modificar produção automaticamente.
+
 ## Segurança e execução
 - Por padrão: apenas leitura, análise e simulações locais. Não alterar produção, ativar/publish workflows, disparar WhatsApp real ou mudar credenciais sem autorização.
 - Validar contratos reais de API e MCP antes de usar; rejeitar comportamentos inseguros de fallback.

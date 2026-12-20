@@ -228,6 +228,12 @@ Peça:
 7. **Testes:** execute regressão local, teste os casos de erro e valide a integração em ambiente controlado.
 8. **Publicação:** só depois de autorização explícita, com backup e rollback documentados.
 
+### Auditoria contínua com PostgreSQL + pgvector
+
+Para novos agentes e evoluções dos existentes, adotar o padrão [Auditoria de conversas WhatsApp com pgvector](modules/auditoria-pgvector/README.md): armazenar histórico autorizado e correlacionar mensagens com versões de prompts, workflows e logs; recuperar contexto via busca híbrida e gerar relatórios diários e investigações sob demanda por um agente auditor separado. A análise deve apresentar evidências, causas prováveis, severidade e testes de regressão, com revisão humana antes de qualquer correção.
+
+O pgvector é uma extensão do PostgreSQL, disponível também no Supabase. A implementação exige embeddings, isolamento por cliente e testes de segurança e recuperação. Não é necessário substituir a memória/buffer operacional existente, instalar um banco vetorial separado ou alterar produção para adotar a especificação. A ativação depende de homologação e autorização.
+
 ### Exemplo: envio de imagens de horários
 
 O segundo workflow fornecido tem rotas para enviar imagens de horários de aulas. No novo cliente, esse mecanismo deve virar um **módulo opcional**, não uma regra de todos os projetos. Configure a unidade e a imagem corretas, envie **somente quando solicitado**, valide o retorno da API e impeça duplicações.
@@ -315,6 +321,7 @@ standards/seguranca.md
 standards/metodologia-bspa.md
 standards/testes.md
 modules/envio-imagens/README.md
+modules/auditoria-pgvector/README.md
 templates/briefing-cliente.md
 ```
 

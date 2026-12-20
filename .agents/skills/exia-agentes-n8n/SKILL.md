@@ -23,6 +23,9 @@ Use para qualquer tarefa de criação, manutenção, engenharia reversa, refator
 9. Respeite `standards/economia-tokens.md`: não recarregar workflow integral em loop nem despejar dados completos no contexto.
 10. Para escrita remota: confirmar workflow autorizado e inativo, backup e versão atual, validar, salvar apenas após autorização, conferir persistência e nunca enviar mensagens reais em homologação.
 
+## Auditoria de conversas com pgvector
+Ler e aplicar `modules/auditoria-pgvector/README.md` ao especificar agentes novos, evoluir bases ou investigar falhas de atendimento. Usar PostgreSQL/Supabase com busca híbrida e histórico autorizado, correlacionar evidências com prompts e logs, auditar novos atendimentos incrementalmente e propor correções com testes. Preservar memória operacional, isolamento por tenant e revisão humana; não executar alterações em produção sem autorização.
+
 ## Especializações de prompt
 **Distribuição e varejo:** conversa objetiva, produtos, categorias, preços configurados, condições comerciais, pedidos e logística.
 **Serviços:** escuta ativa, qualificação, empatia contextual, objeções e agendamento quando houver disponibilidade confirmada.
