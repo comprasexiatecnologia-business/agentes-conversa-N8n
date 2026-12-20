@@ -30,7 +30,7 @@
 ## Eficiência
 - Snapshot uma vez por versão; patches/diffs; testes locais antes dos remotos.
 - Não despejar JSONs, logs ou históricos no contexto. Guardar arquivos locais e mostrar resumos.
-- Skills específicas sob demanda e MCP apenas quando necessário.
+- Skills específicas sob demanda e MCP apenas quando necessário. Seguir `standards/selecao-ferramentas.md`: Serena para navegação/refatoração semântica local, parser/patch para JSON de workflows, skills n8n para contratos e padrões, MCP n8n para estado remoto e pgvector para contexto histórico. Não invocar ferramentas redundantes; confirmar conexão e escopo somente quando a tarefa exigir.
 - Manter checkpoint de decisões, alterações, pendências, testes e próxima etapa para retomar sem refazer trabalho.
 - Economia nunca dispensa autenticação, isolamento, idempotência, concorrência, pausa humana ou testes essenciais.
 

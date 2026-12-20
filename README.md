@@ -217,6 +217,10 @@ Peça:
 
 ---
 
+### 4.6 — Serena e seleção de ferramentas
+
+Adotar [Serena e o roteamento por tarefa](standards/selecao-ferramentas.md) para navegação e edição semântica de código em Claude Code e Codex. O guia contém instalação oficial pelo uv, configuração dos clientes e critérios para usar Serena, skills n8n, MCP n8n, pgvector ou ferramentas locais. Instalar/configurar apenas o que for necessário; não usar Serena para substituir a validação de workflows JSON nem pgvector para consultar fatos exatos.
+
 ## 5. Como iniciar um novo projeto de agente
 
 1. **Briefing:** identifique o segmento do cliente e os objetivos do agente WhatsApp.
@@ -317,6 +321,7 @@ bases/varejo/workflow.json                # Workflow 48 nodes, saneado
 bases/servicos/prompt.md                  # Prompt referência prestadora de serviços
 bases/servicos/workflow.json              # Workflow 51 nodes, saneado
 standards/economia-tokens.md
+standards/selecao-ferramentas.md
 standards/seguranca.md
 standards/metodologia-bspa.md
 standards/testes.md

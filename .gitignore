@@ -12,3 +12,6 @@ logs/
 executions/
 workspaces/
 clients/*/exports/
+
+# Estado local do Serena: não versionar caches, memórias ou configurações locais
+.serena/

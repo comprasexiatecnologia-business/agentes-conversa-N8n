@@ -23,6 +23,9 @@ Use para qualquer tarefa de criação, manutenção, engenharia reversa, refator
 9. Respeite `standards/economia-tokens.md`: não recarregar workflow integral em loop nem despejar dados completos no contexto.
 10. Para escrita remota: confirmar workflow autorizado e inativo, backup e versão atual, validar, salvar apenas após autorização, conferir persistência e nunca enviar mensagens reais em homologação.
 
+## Seleção de ferramentas e Serena
+Aplicar `standards/selecao-ferramentas.md` conforme a tarefa: Serena para símbolos e dependências do código local suportado, parser/patch para workflows JSON, skill oficial n8n específica para semântica do n8n, MCP n8n para dados remotos e pgvector para contexto semântico de conversas. Não carregar tudo de uma vez; para Markdown simples ou consulta exata, preferir ferramenta nativa ou SQL/API. Verificar disponibilidade e projeto antes de usar Serena, manter memórias e dados sensíveis fora do Git.
+
 ## Auditoria de conversas com pgvector
 Ler e aplicar `modules/auditoria-pgvector/README.md` ao especificar agentes novos, evoluir bases ou investigar falhas de atendimento. Usar PostgreSQL/Supabase com busca híbrida e histórico autorizado, correlacionar evidências com prompts e logs, auditar novos atendimentos incrementalmente e propor correções com testes. Preservar memória operacional, isolamento por tenant e revisão humana; não executar alterações em produção sem autorização.
 

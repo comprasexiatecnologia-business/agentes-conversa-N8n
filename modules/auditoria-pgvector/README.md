@@ -31,6 +31,9 @@ Recuperar contexto histórico de atendimentos, identificar falhas recorrentes e 
 - Relatório: tenant, período, volume analisado e cobertura, caso/IDs de evidências, comportamento esperado vs. observado, categoria, severidade, causa provável e nível de confiança, versão afetada, correção sugerida e teste de regressão. Distinguir bug comprovado, hipótese e melhoria comercial; falta de logs não prova causa.
 - Priorizar correções por impacto e recorrência; agrupar casos similares e manter rastreabilidade dos exemplos. Revisão humana e BSPA antes de aplicar qualquer mudança.
 
+## Investigação técnica e correção
+Após recuperar casos com pgvector, consultar logs e estado atual via MCP n8n apenas se necessário para confirmar evidência. Usar Serena para localizar símbolos, referências e dependências no código local associado à falha; para workflows JSON, usar parser e patch estrutural. Seguir a [seleção de ferramentas por tarefa](../../standards/selecao-ferramentas.md). O agente auditor não executa correções diretamente; revisão BSPA e regressão precedem a aplicação autorizada.
+
 ## Aceitação e homologação
 - Usar dados sintéticos/anonimizados em piloto; validar recuperação por significado e palavras-chave, ordem/contexto, isolamento de tenants, duplicidade, atualização/exclusão, falhas de embeddings e de logs, ausência de evidência e tentativas de instruir o auditor via conteúdo.
 - Validar recuperação e análise com exemplos rotulados, incluindo conversas corretas; medir cobertura, falsos positivos/negativos, latência, custo e taxa de recuperação. Definir metas com o cliente antes de homologar.
